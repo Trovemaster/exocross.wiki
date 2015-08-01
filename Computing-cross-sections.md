@@ -1,0 +1,120 @@
+The method is described in: 
+C. Hill, S. N. Yurchenko, J. Tennyson, "Temperature-dependent molecular absorption cross sections for exoplanets and other atmospheres",  Icarus, 226, 1673-1677 (2013). 
+[link to article](http://www.sciencedirect.com/science/article/pii/S0019103512003041)
+
+* Gaussian profile 
+
+$\alpha_j$ 
+is the half-width at half-maximum. 
+
+    Temperature  2000.0
+    Range 0.0  12000.0
+    Npoints 200001
+    absorption
+    Gaussian  
+    HWHM 0.5 (cm-1)
+    
+    output abs_gauss_0.5_T2000.0
+
+    States  "../all/ch4-50.states-all"
+    
+    Transitions
+     a-03000.dat
+     a-03100.dat
+     a-03200.dat
+     a-03300.dat
+     a-03400.dat
+     a-03500.dat
+     a-03600.dat
+     a-03700.dat
+     a-03800.dat
+     a-03900.dat
+    end
+
+* Doppler profile 
+m is the effective mass of the molecule in amu. 
+
+    Temperature  1500.0
+    Range 0.0  12000.0
+    Npoints 200001
+    
+    emission
+    doppl
+    mass 16.0313
+
+    output dop_emiss_1500.0
+    States ch4-50.states-all
+
+    Transitions a-02100.dat
+
+* Lorentzian profile
+
+$$
+f(\nu) = \frac{b}{2\pi c} \frac{\alpha }{(\alpha/2)^2+(\nu-\nu_0)^2},
+$$
+where b is the normalization factor. 
+
+    Temperature  300
+    Range 0.0  10000.0
+    Npoints 10001
+    
+    absorption
+    Loren  
+    HWHM 0.1 (cm-1)
+    
+    output abs_lor_0.1_T300.0
+    
+    States  NaH.states
+    
+    Transitions NiH.trans
+
+
+* Stick spectrum
+
+    (ScH stick spectrum)
+    Temperature 1500.0
+    Range 0.  16000.0
+    
+    Npoints 16001
+    
+    absorption
+    stick 
+    threshold 1e-29
+    
+    output ScH_1500K_stick
+    States       ScH.states
+    Transitions  ScH.trans
+
+* bin 
+give average intensity per the wavenumber interval as defined by Range/(Npoints-1)
+
+    (ScH bin spectrum)
+    Temperature 1500.0
+    Range 0.  16000.0
+    
+    Npoints 16001
+
+    absorption
+    bin  
+    
+    output ScH_1500K_bin_stick
+    States       ScH.states
+    Transitions  ScH.trans
+
+
+* Box
+gives the maximal transition intensity per wavenumber interval, which is a cheaper alternative for the stick spectrum
+
+     (ScH box spectrum)
+    Temperature 1500.0
+    Range 0.  16000.0
+    
+    Npoints 16001
+    
+    absorption
+    box
+    threshold 1e-29
+    
+    output ScH_1500K_box_stick
+    States       ScH.states
+    Transitions  ScH.trans
