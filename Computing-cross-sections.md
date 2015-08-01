@@ -3,9 +3,9 @@ C. Hill, S. N. Yurchenko, J. Tennyson, "Temperature-dependent molecular absorpti
 [link to article](http://www.sciencedirect.com/science/article/pii/S0019103512003041)
 
 * Gaussian profile 
-
-$\alpha_j$ 
-is the half-width at half-maximum. 
+![Doppler](https://github.com/Trovemaster/exocross/blob/master/img/doppl.png)
+alpha is the half-width at half-maximum. 
+**Example:**
 
     Temperature  2000.0
     Range 0.0  12000.0
@@ -32,7 +32,9 @@ is the half-width at half-maximum.
     end
 
 * Doppler profile 
+![Doppler](https://github.com/Trovemaster/exocross/blob/master/img/alpha.png)
 m is the effective mass of the molecule in amu. 
+
 
     Temperature  1500.0
     Range 0.0  12000.0
@@ -47,6 +49,7 @@ m is the effective mass of the molecule in amu.
 
     Transitions a-02100.dat
 
+
 * Lorentzian profile
 
 $$
@@ -57,7 +60,7 @@ where b is the normalization factor.
     Temperature  300
     Range 0.0  10000.0
     Npoints 10001
-    
+ 
     absorption
     Loren  
     HWHM 0.1 (cm-1)
