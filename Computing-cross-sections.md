@@ -5,17 +5,19 @@ C. Hill, S. N. Yurchenko, J. Tennyson, "Temperature-dependent molecular absorpti
 * Gaussian profile 
 ![Doppler](https://github.com/Trovemaster/exocross/blob/master/img/doppl.png)
 alpha is the half-width at half-maximum. 
-**Example:**
+
+### Example:
 
     Temperature  2000.0
     Range 0.0  12000.0
+    
     Npoints 200001
     absorption
     Gaussian  
     HWHM 0.5 (cm-1)
     
     output abs_gauss_0.5_T2000.0
-
+    
     States  "../all/ch4-50.states-all"
     
     Transitions
@@ -30,11 +32,14 @@ alpha is the half-width at half-maximum.
      a-03800.dat
      a-03900.dat
     end
+    
 
 * Doppler profile 
+
 ![Doppler](https://github.com/Trovemaster/exocross/blob/master/img/alpha.png)
 m is the effective mass of the molecule in amu. 
 
+### Example
 
     Temperature  1500.0
     Range 0.0  12000.0
@@ -52,10 +57,11 @@ m is the effective mass of the molecule in amu.
 
 * Lorentzian profile
 
-$$
-f(\nu) = \frac{b}{2\pi c} \frac{\alpha }{(\alpha/2)^2+(\nu-\nu_0)^2},
-$$
+![Lorentz](https://github.com/Trovemaster/exocross/blob/master/img/lorentz.png)
+
 where b is the normalization factor. 
+
+### Example:
 
     Temperature  300
     Range 0.0  10000.0
@@ -74,6 +80,8 @@ where b is the normalization factor.
 
 * Stick spectrum
 
+### Example
+
     (ScH stick spectrum)
     Temperature 1500.0
     Range 0.  16000.0
@@ -87,28 +95,33 @@ where b is the normalization factor.
     output ScH_1500K_stick
     States       ScH.states
     Transitions  ScH.trans
+    
 
 * bin 
 give average intensity per the wavenumber interval as defined by Range/(Npoints-1)
+
+### Example:
 
     (ScH bin spectrum)
     Temperature 1500.0
     Range 0.  16000.0
     
     Npoints 16001
-
+    
     absorption
     bin  
     
     output ScH_1500K_bin_stick
     States       ScH.states
     Transitions  ScH.trans
-
+    
 
 * Box
 gives the maximal transition intensity per wavenumber interval, which is a cheaper alternative for the stick spectrum
 
-     (ScH box spectrum)
+### Example:
+
+    (ScH box spectrum)
     Temperature 1500.0
     Range 0.  16000.0
     
@@ -121,3 +134,4 @@ gives the maximal transition intensity per wavenumber interval, which is a cheap
     output ScH_1500K_box_stick
     States       ScH.states
     Transitions  ScH.trans
+
