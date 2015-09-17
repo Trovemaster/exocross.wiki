@@ -96,5 +96,7 @@ or
 `Verbose 3`
 * `histogram` computing crosssections using intensities saved on the (equidistant) grid.  
  
+* `ioffset` is a in integer factor to compute the wavenumber offset in units of HWHM: 
+  offset = ioffset*hwhm
         
 
