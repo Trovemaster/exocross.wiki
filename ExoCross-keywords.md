@@ -38,22 +38,63 @@ Only one of these two types is needed, it can appear outside any sections anywhe
 * Partfunc or Partition-function: To compute the partition function and its contributions for a set of temperature; it also starts  a section defining the corresponding parameters
 
 - Ntemps: Number of temperature steps
+
+`Ntemps 500`
+
 - TempMax, maxtemps: Maximal temperature 
-- Moment: Moment to compute
+
+`TempMax 5000.0`
+
+- Moment: Moment to compute (0=none,1=Q1,2=Q2,3=CP)
+
+`moment 1`
+
 - CP: the same as Moment 3 
 
-* output: File name for crosssections, stick-spectra etc. 
-* States, StatesFile, ,StateFiile, States_file, States-File: The name of the .states file
-* Transitions, TransitionFiles: The name of the .trans file or the section name for the list of the .trans files. 
-* Threshold: Intensity threshold
-* Enermax: Energy Threshold
-* Gaussian, Gauss, Gauss0, Doppler, Doppl, Doppl0, Box, Bin, Rect,  Sticks, Stick: The type of the line profile. 
-* HWHM, HalfWidth: Half width at the half maximum, used for Gauss, Lorenz.
-* Mass, Masses: Effective molecular mass (u0), used for Doppl.
-* Verbose: verbose level, defines the amount of data to be printed out in the output 
+`CP`
 
+* output: File name for crosssections, stick-spectra etc. 
+
+`output CH4_stick_T300K`
+
+* States, StatesFile, ,StateFiile, States_file, States-File: The name of the .states file
+`States CH4_linelist.states`
+* Transitions, TransitionFiles: The name of the .trans file or the section name for the list of the .trans files. 
+`Transitions CH4_linelist.trans`
+or
+
+`   Transitions`
+     `CH4_100.trans`
+     `CH4_200.trans`
+     `CH4_300.trans`
+     `CH4_400.trans`
+   `end`
+ 
+* Threshold: Intensity threshold
+
+`Threshold 1e-28`
+
+* Enermax: Energy Threshold used to select states below some energy value
+
+`enermax  20000.0`
+
+* Gaussian, Gauss, Gauss0, Doppler, Doppl, Doppl0, Box, Bin, Rect,  Sticks, Stick, Voigt: The type of the line profile. 
+
+`gauss`
+
+`Doppler`
+
+`stick`
+
+`bin`
+
+* HWHM, HalfWidth: Half width at the half maximum, used for Gauss, Lorenz.
+`HWHM  0.1` 
+* Mass, Masses: Effective molecular mass (u0), used for Doppl.
+`mass` 16.0
+* Verbose: verbose level, defines the amount of data to be printed out in the output 
 `Verbose 3`
+* `histogram` computing crosssections using intensities saved on the (equidistant) grid.  
  
         
-
 
