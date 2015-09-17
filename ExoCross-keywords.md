@@ -25,13 +25,15 @@
 
 > Aliases: Npoints, Number-of-points
 
-* Absorption: type of spectra 
+* `Absorption`: type of spectra 
 
 `Absorption`
 
-* Emission: type of spectra`  
+* `Emission`: type of spectra`  
 
 `Emission`
+
+* `lifetime`: type of spectra, to compute life time of Ej as 1/sum_i A_ji; saved into a new .life file.
 
 Only one of these two types is needed, it can appear outside any sections anywhere in the program. 'Absorption' is default. 
 
