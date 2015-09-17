@@ -35,7 +35,7 @@
 
 * `lifetime`: type of spectra, to compute life time of Ej as 1/sum_i A_ji; saved into a new .life file.
 
-Only one of these two types is needed, it can appear outside any sections anywhere in the program. 'Absorption' is default. 
+Only one of these three types is needed, it can appear outside any sections anywhere in the program. 'Absorption' is default. 
 
 * Partfunc or Partition-function: To compute the partition function and its contributions for a set of temperature; it also starts  a section defining the corresponding parameters
 
