@@ -59,18 +59,21 @@ Only one of these three types is needed, it can appear outside any sections anyw
 
 `output CH4_stick_T300K`
 
-* States, StatesFile, ,StateFiile, States_file, States-File: The name of the .states file
+* `States`, `StatesFile`, `StateFile`, `States_file`, `States-File`: The name of the .states file
 `States CH4_linelist.states`
+
 * Transitions, TransitionFiles: The name of the .trans file or the section name for the list of the .trans files. 
+
 `Transitions CH4_linelist.trans`
+
 or
 
-`   Transitions`
-     `CH4_100.trans`
-     `CH4_200.trans`
-     `CH4_300.trans`
-     `CH4_400.trans`
-   `end`
+    Transitions
+     CH4_100.trans
+     CH4_200.trans
+     CH4_300.trans
+     CH4_400.trans
+    end
  
 * Threshold: Intensity threshold
 
