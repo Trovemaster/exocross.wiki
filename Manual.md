@@ -6,5 +6,5 @@ ExoCross is  a Fortran 95 code for generating spectra (emission. absorption) and
 1.  [Computing cross-sections (examples)](https://github.com/Trovemaster/exocross/wiki/Computing-cross-sections) 
 1.  [Applying filters](https://github.com/Trovemaster/exocross/wiki/Applying-filters) 
 1. [Examples of batch jobs](https://github.com/Trovemaster/exocross/wiki/Examples-of-batch-jobs)
-1. [Computing life-times (examlpe)]()
+1. [Computing life-times (examlpe)](https://github.com/Trovemaster/exocross/wiki/Computing-lifetimes)
 
