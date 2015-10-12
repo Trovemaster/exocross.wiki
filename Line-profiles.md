@@ -1,12 +1,47 @@
 ## Doppler 
 
+Example 
+
+     temperature 2000.0 
+     absorption
+     Doppler
+
+
+
 ## Gaussian
+
+Example 
+
+     temperature 2000.0 
+     absorption
+     gaussian
+     hwhm .321
 
 ## Voigt
 
-## Lorentzian 
+Example 
 
-## Pseudo-Voigt (see [https://en.wikipedia.org/wiki/Voigt_profile](https://en.wikipedia.org/wiki/Voigt_profile))
+     temperature 2000.0 
+     absorption
+     voigt
+     hwhm .321
+     mass 16.0313
+     offset 25 (cm-1)
+
+
+
+## Lorentzian 
+Example 
+
+     temperature 2000.0 
+     absorption
+     lorentzian
+     hwhm .321
+     offset 25 (cm-1)
+
+## Pseudo-Voigt 
+
+(see [https://en.wikipedia.org/wiki/Voigt_profile](https://en.wikipedia.org/wiki/Voigt_profile))
 
 The Pseudo-Voigt Profile (or Pseudo-Voigt Function) is an approximation of the Voigt Profile V(x), using a linear combination of a Gaussian curve G(x) and a Lorentzian curve L(x) instead of their convolution.
 
@@ -26,6 +61,6 @@ Example
      pseudo
      hwhm .321
      mass 16.0313
-
+     offset 25 (cm-1)
 
 
