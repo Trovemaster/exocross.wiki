@@ -83,7 +83,7 @@ or
 
 `enermax  20000.0`
 
-* Gaussian, Gauss, Gauss0, Doppler, Doppl, Doppl0, Box, Bin, Rect,  Sticks, Stick, Voigt: The type of the line profile. 
+* Gaussian, Gauss, Gauss0, Doppler, Doppl, Doppl0, Box, Bin, Rect,  Sticks, Stick, Voigt, pseudo: The type of the line profile. 
 
 `gauss`
 
@@ -104,4 +104,8 @@ or
 * `ioffset` is a in integer factor to compute the wavenumber offset in units of HWHM: 
   offset = ioffset*hwhm
         
+* `offset` is a factor to compute the wavenumber offset in cm-1
+
+     `offset 25 (cm-1)`
+
 
