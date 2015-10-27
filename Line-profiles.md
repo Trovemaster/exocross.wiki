@@ -63,4 +63,46 @@ Example
      mass 16.0313
      offset 25 (cm-1)
 
+## Pseudo-Liu 
 
+Liu_Lin_JOptSocAmB_2001
+
+Example 
+
+     absorption
+     pseudo-Liu
+     hwhm .321
+     mass 16.0313
+     offset 25 (cm-1)
+
+## Pseudo-Rocco
+
+Rocco_Cruzado_ActaPhysPol_2012
+
+Example 
+
+     absorption
+     pseudo-Rocco
+     hwhm .321
+     mass 16.0313
+     offset 25 (cm-1)
+
+
+## Voigt-parameters 
+
+`Species` or  `Broadener` starts a section to define the Voigt-type broadening parameters 
+
+     gamma(Voigt) = \sum_i gamma_i (T0_i/T)^n P/P0_i ratio_i 
+
+The keywords are: 
+`gamma`, `n`, `T0`, `P0`, `ratio`
+
+The name of the species should be the first thing on the line. 
+
+
+Example 
+
+     Species
+       H2  gamma 0.05 n 0.4 t0 298.0 ratio 0.9
+       He  gamma 0.05 n 0.4 t0 298.0 ratio 0.1
+     end
