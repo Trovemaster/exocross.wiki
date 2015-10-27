@@ -95,14 +95,22 @@ Example
      gamma(Voigt) = \sum_i gamma_i (T0_i/T)^n P/P0_i ratio_i 
 
 The keywords are: 
-`gamma`, `n`, `T0`, `P0`, `ratio`
+`gamma` or `gamma0` is the reference HWHM (cm-1), `n` is the exponent n_i, `T0` is the reference T (K),usually 298, `P0` is the reference pressure in bar, usually 1, `ratio` is the mixing ratio of the species (unitless), for example the solar mixing ratio of H2 and He is 0.9 and 0.1. 
 
 The name of the species should be the first thing on the line. 
 
+The `pressure` value in bar must be specified (otherwise P=1 bar is assumed). 
+
+The effective molar `mass` of the molecule/atom mass  be specified (1.0 is the default). 
 
 Example 
 
+     mass 16.0
+     pressure 0.5 
+     Temperature 1300.0 
      Species
        H2  gamma 0.05 n 0.4 t0 298.0 ratio 0.9
-       He  gamma 0.05 n 0.4 t0 298.0 ratio 0.1
+       He  gamma 0.04 n 1.0 t0 298.0 ratio 0.1
      end
+
+
