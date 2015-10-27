@@ -108,4 +108,23 @@ or
 
      `offset 25 (cm-1)`
 
+* `pressure` value in bar must be specified (otherwise P=1 bar is assumed) used for Voigt. 
+
+
+* `Species` or  `Broadener` starts a section to define the Voigt-type broadening parameters 
+
+     gamma(Voigt) = \sum_i gamma_i (T0_i/T)^n P/P0_i ratio_i 
+
+`gamma` or `gamma0` is the reference HWHM (cm-1) for Voigt used in `Species` 
+
+`n` is the exponent n_i for Voigt used in `Species` 
+
+`T0` is the reference T (K), usually 298 for Voigt used in `Species` 
+
+`P0` is the reference pressure in bar, usually 1 for Voigt used in `Species`
+
+`ratio` is the mixing ratio of the species (unitless) for example the solar mixing ratio of H2 and He is 0.9 and 0.1 (`species`). 
+
+The name of the species should be the first thing on the line. 
+
 
