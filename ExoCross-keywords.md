@@ -127,4 +127,13 @@ or
 
 The name of the species should be the first thing on the line. 
 
+Example:
+
+     mass 16.0
+     pressure 0.5 
+     Temperature 1300.0 
+     Species
+       H2  gamma 0.05 n 0.4 t0 298.0 ratio 0.9
+       He  gamma 0.04 n 1.0 t0 298.0 ratio 0.1
+     end
 
