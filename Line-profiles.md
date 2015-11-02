@@ -114,3 +114,22 @@ Example
      end
 
 
+
+## Voigt-Quad is the Voigt obtained using the Guass-Hermite quadrature integrations. An analytical integration of the Lorentzian is used for the average contribution for each bin. The effect of the line truncation with offset parameter is folded back into the main part using the analytical expression. The line guarantees the area to conserve. 
+
+
+Example 
+
+     Temperature   500  (K)
+     pressure 10. (bar)
+     absorption
+     Voigt-Quad
+     mass 16.0313
+     offset 25 (cm-1)
+     nquad   20   (N quadrature points)
+     
+     Species
+       H2  gamma 0.05 n 0.4 t0 298.0 ratio 0.9
+       He  gamma 0.04 n 1.0 t0 298.0 ratio 0.1
+     end
+
