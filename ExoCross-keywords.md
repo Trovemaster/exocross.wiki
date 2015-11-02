@@ -83,7 +83,7 @@ or
 
 `enermax  20000.0`
 
-* Gaussian, Gauss, Gauss0, Doppler, Doppl, Doppl0, Box, Bin, Rect,  Sticks, Stick, Voigt, pseudo: The type of the line profile. 
+* Gaussian, Gauss, Gauss0, Doppler, Doppl, Doppl0, Box, Bin, Rect,  Sticks, Stick, Voigt, pseudo, pse-Rocco, pse-Liu, Voig-Quad: The type of the line profile. 
 
 `gauss`
 
@@ -136,4 +136,7 @@ Example:
        H2  gamma 0.05 n 0.4 t0 298.0 ratio 0.9
        He  gamma 0.04 n 1.0 t0 298.0 ratio 0.1
      end
+
+`nquad` is the number of quadrature points used for `Voigt-Quad`
+
 
