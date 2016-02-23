@@ -134,7 +134,9 @@ The broadening file has the following structure
      0.0156 0.417       1       2
      0.0164 0.350       2       3
 
-where the first two columns are Voigt's gamma and n, and the last two are J" and J' (i.e. in the opposite to the conventional order). 
+where the first two columns are Voigt's gamma and n, and the last two are J" and J' (i.e. in the opposite to the conventional order). The values `gamma` and `n` in the `species` section are the default values in case of missing Js in the broadening file. 
+
+
 
 ## Voigt-Quad 
 
