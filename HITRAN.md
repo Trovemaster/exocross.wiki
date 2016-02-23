@@ -1,5 +1,7 @@
 ExoCross can be used with the standard HITRAN line list by adding the `HITRAN`keyword anywhere in the input file (outside any sections). This will also require the partition function (`pf`) and isotopologue number (`iso`) defined. 
 
+Currently the HITRAN broadening parameters cannot be not used, as well as the quantum numbers are all ignored. The .states file is not required and ignored if given. The HITRAN total statistical weights are used directly.
+
 For example: 
 
     Temperature  296.0
