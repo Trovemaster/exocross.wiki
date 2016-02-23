@@ -113,7 +113,28 @@ Example
        He  gamma 0.04 n 1.0 t0 298.0 ratio 0.1
      end
 
+A J-dependent set of broadening parameters can be provided in an external file, e.g.
+ 
 
+     mass 16.0
+     pressure 0.5 
+     Temperature 1300.0 
+
+     species 
+       H2  gamma 0.0207 n 0.44 t0 298.0 file 1H2-16O__H2.broad model JJ ratio 0.84
+       He  gamma 0.043  n 0.02 t0 298.0 file  1H2-16O__He.broad model JJ ratio 0.16
+     end
+
+where `file` is the filename with parameters and JJ (alias a1) is the name of  the model. Two models are available: 
+J (or a0) and JJ (or a1), which stand for the broadening dependent on the lower only and the lower/upper Js. 
+
+The broadening file has the following structure 
+
+     0.0145 0.500       0       1
+     0.0156 0.417       1       2
+     0.0164 0.350       2       3
+
+where the first two columns are Voigt's gamma and n, and the last two are J" and J' (i.e. in the opposite to the conventional order). 
 
 ## Voigt-Quad 
 
