@@ -125,6 +125,12 @@ or
 
 `ratio` is the mixing ratio of the species (unitless) for example the solar mixing ratio of H2 and He is 0.9 and 0.1 (`species`). 
 
+`file` is the name of the file with broadening parameters 
+
+`model` is the broadening model, e.g. `J` (alias `a0`) or `JJ` (alias `a1`). 
+
+`nquad` is the number of quadrature points used for `Voigt-Quad`
+
 The name of the species should be the first thing on the line. 
 
 Example:
@@ -137,6 +143,25 @@ Example:
        He  gamma 0.04 n 1.0 t0 298.0 ratio 0.1
      end
 
-`nquad` is the number of quadrature points used for `Voigt-Quad`
+or 
 
+     Species
+       H2  gamma 0.0207 n 0.44 t0 298.0 file 1H2-16O__H2__a1.broad model JJ ratio 0.84
+       He  gamma 0.043 n 0.02 t0 298.0 file  1H2-16O__He__a1.broad model JJ ratio 0.16
+     end
+
+
+
+* `HITRAN` is to use the HITRAN-forma of the transition file, requires also the definition of the partition function `pf` and the isotopologue number `iso`. No .states is required.  
+
+`iso` is the isotopologue number of a HITRAN molecule, e.g. 261 for 12C2H2. 
+Example 
+
+    hitran
+    iso 261
+    pf 1000.0
+    output C2H2_ab_g0.5
+    Transitions  26_hit12.par
+
+  
 
