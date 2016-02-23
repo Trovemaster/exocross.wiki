@@ -10,7 +10,6 @@ For example:
     absorption
     gauss
     hwhm 0.5 (cm-1)
-    ioffset 25
     
     hitran
     iso 261
