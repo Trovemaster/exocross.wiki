@@ -30,6 +30,8 @@ In order to be able using J-dependent Voigt line-profiles, a J-value can be give
 For example: 
 
     
+    histogram-J
+    
     Temperature  1000.0
     pressure 1
     Range 0.0  10000.0
