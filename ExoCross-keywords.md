@@ -75,6 +75,9 @@ or
      CH4_400.trans
     end
  
+In combination with the keyword `histogram-J` the transition filename can be followed by the J-value this file is associated with. 
+
+
 * Threshold: Intensity threshold
 
 `Threshold 1e-28`
@@ -99,7 +102,10 @@ or
 `mass` 16.0
 * Verbose: verbose level, defines the amount of data to be printed out in the output 
 `Verbose 3`
-* `histogram` computing crosssections using intensities saved on the (equidistant) grid.  
+* `histogram` computing crosssections using intensities saved on (usually) an equidistant grid.  
+
+* `histogram-J` computing cross-sections using intensities saved on a grid with J-dependent histogram files. 
+
  
 * `ioffset` is a in integer factor to compute the wavenumber offset in units of HWHM: 
   offset = ioffset*hwhm
