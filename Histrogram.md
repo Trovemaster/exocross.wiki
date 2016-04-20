@@ -1,8 +1,8 @@
-ExoCross can use the precomputed _binned_ cross-sections (i.e. with keyword 'bin') in order to put a line-profile on such a _binned_ transition treating it as a single line with a combined intensity. It is therefore assumed that the corresponding binned-cross-sections are pre-computed for a given T. The advantage of this approach is that calculations of the cross-sections for line-profiles are much faster due to the smaller number of bins relative to the number of lines. 
+ExoCross can use the precomputed _binned_ cross-sections (i.e. with keyword `bin`) in order to put a line-profile on such a _binned_ transition treating it as a single line with a combined intensity. It is therefore assumed that the corresponding binned-cross-sections are pre-computed for a given T. The advantage of this approach is that calculations of the cross-sections for line-profiles are much faster due to the smaller number of bins relative to the number of lines. 
 
 The approximation used is that the line-centres for all transitions within a given bin sifted to the centre of the bin. 
 
-This option can be invoked by giving a keyword `histogram' (or `histogram-J`, see below) anywhere in the body of the inout file. The states file in this case is used only for the partition function. The histograms (binned-cross-sections) are then given as usual transition files. Otherwise the input file is as usual. 
+This option can be invoked by giving a keyword `histogram` (or `histogram-J`, see below) anywhere in the body of the inout file. The states file in this case is used only for the partition function. The histograms (binned-cross-sections) are then given as usual transition files. Otherwise the input file is as usual. 
 
 
 For example: 
