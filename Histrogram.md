@@ -41,8 +41,6 @@ For example:
       H2  gamma 0.0207 n 0.027 t0 298.0 file  1H2-16O__Nina__H2__a1.broad model JJ ratio 0.84
     end
     
-    
-    
     absorption
     voi-quad
     mass 18
@@ -50,10 +48,8 @@ For example:
     output H2O_voi-q_1000K_1bar
     offset 25.0
     nquad  40
-     
     
     States  1H2-16O__BT2.states
-    
     
     Transitions
       bin-J0_T3500_grid1_1e-4.xsec     0
@@ -63,5 +59,4 @@ For example:
       bin-J4_T3500_grid1_1e-4.xsec     4
       bin-J5_T3500_grid1_1e-4.xsec     5
     end
-    
             
