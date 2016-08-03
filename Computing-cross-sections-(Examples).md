@@ -15,6 +15,7 @@ alpha is the half-width at half-maximum.
     absorption
     Gaussian  
     HWHM 0.5 (cm-1)
+    threshold 1e-40 (to skip weak lines)
     
     output abs_gauss_0.5_T2000.0
     
