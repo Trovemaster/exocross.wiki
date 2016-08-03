@@ -78,7 +78,7 @@ or
 In combination with the keyword `histogram-J` the transition filename can be followed by the J-value this file is associated with. 
 
 
-* Threshold: Intensity threshold
+* Threshold: Intensity threshold. A line is skipped from line profile evaluation, or simply from the output if the corresponding absorption coefficient/emissivity is smaller than `Threshold`. 
 
 `Threshold 1e-28`
 
