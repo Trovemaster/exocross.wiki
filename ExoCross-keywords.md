@@ -125,6 +125,8 @@ In combination with the keyword `histogram-J` the transition filename can be fol
 
 `n` is the exponent n_i for Voigt used in `Species` 
 
+`delta` is the pressure shift. 
+
 `T0` is the reference T (K), usually 298 for Voigt used in `Species` 
 
 `P0` is the reference pressure in bar, usually 1 for Voigt used in `Species`
@@ -158,7 +160,7 @@ or
 
 
 
-* `HITRAN` is to use the HITRAN-forma of the transition file, requires also the definition of the partition function `pf` and the isotopologue number `iso`. No .states is required.  
+* `HITRAN` is to use the HITRAN-format of the transition file or output.  Reading from hitran (.par) requires also the definition of the partition function `pf` and the isotopologue number `iso`. No .states is needed. To read from HITRAN use `HITRAN REAAD` 
 
 `iso` is the isotopologue number of a HITRAN molecule, e.g. 261 for 12C2H2. 
 Example 
