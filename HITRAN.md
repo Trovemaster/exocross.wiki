@@ -22,7 +22,7 @@ For example:
     
     
 
-HITRAN keyword can also also used for writing in the HITRAN output. In this case the broadening parameters are expected to be specified for air and self as part of the SPECIES section. To invoke HITRAN output use WRITE within the HITRAn section. The ID and ISO should be also specified inside this section.
+HITRAN keyword can also also used for writing in the HITRAN output. In this case the broadening parameters are expected to be specified for air and self as part of the SPECIES section, including delta. To invoke HITRAN output use WRITE next to the HITRAN keyword. The ID_ISO should be also specified using ISO keyword.
 
 
     
@@ -33,11 +33,8 @@ HITRAN keyword can also also used for writing in the HITRAN output. In this case
     stick
     threshold -1e-25
     
-    hitran
-      write
-      id  12
-      iso 1
-    end
+    hitran write
+    iso 28
     
     pressure  1.0
     species 
