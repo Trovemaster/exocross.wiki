@@ -59,6 +59,8 @@ Only one of these three types is needed, it can appear outside any sections anyw
 
 `output CH4_stick_T300K`
 
+* Cooling is a section name to compute the cooling function on a grid of temperatures. The parameters used in the Cooliing section are TempMax (maxtemps) and Ntemps, see Partfunc. 
+
 * `States`, `StatesFile`, `StateFile`, `States_file`, `States-File`: The name of the .states file
 `States CH4_linelist.states`
 
