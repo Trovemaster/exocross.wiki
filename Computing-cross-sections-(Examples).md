@@ -127,6 +127,8 @@ gives the maximal transition intensity per wavenumber interval, which is a cheap
     Range 0.  16000.0
     
     Npoints 16001
+
+    abundance 0.97
     
     absorption
     box
