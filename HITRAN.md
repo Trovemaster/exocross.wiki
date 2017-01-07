@@ -51,4 +51,22 @@ HITRAN keyword can also also used for writing in the HITRAN output. In this case
     Transitions  NO_128_N15.trans.head
     
     
+The following example allows one to specify the error codes (6 values) for the HITRAN format outputs. It is still a part of the HITRAN section, the six keywords (`error-E`, `error-S`, `error-Air`, `error-self`, `error-delta`) start lines with the corresponding specifications. The Energy and Intensity (S) lines are used to give the ranges of he quantum numbers for different error codes. The other four can hold only one error code.
 
+     
+     hitran
+      write
+      error-E  qn 4 ierr 4  vmax  10 ierr 3  vmax  20 ierr 2  vmax  30  ierr 1  vmax  40 ierr 0  vmax  100 
+      error-S  qn 4 ierr 5  vmax  10 ierr 4  vmax  20 ierr 3  vmax  100 
+      error-Air   ierr 4
+      error-self  ierr 4
+      error-n     ierr 4
+      error-delta ierr 0
+     end
+     
+Here `write` indicates that the HITRAN-stick-like list will be printed. 
+`qn 4` indicates the quantum number (4th column in States after J's columns);
+`ierror 4 vmax 10` means that the error code 4 is applied for all values of `qn` less or equal to 10 etc. 
+`error-Air   ierr 4` indicates that the error code for the Air-broadening is 4. 
+
+ 
