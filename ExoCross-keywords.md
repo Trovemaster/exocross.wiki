@@ -19,6 +19,15 @@
 
 > Aliases: Window, Frequencies, Wavenumbers, Range
 
+* abundance: is the molecular abundance, which is the factor used in intensities or cross-sections. 
+     
+     abundance 0.97
+     
+* Cut-off: to use the HITRAN-cut-off scheme (see HITRAN 2012 paper).  
+`nu_crit` is to give the corresponding parameter in the HITRAN cut-off scheme. 
+     
+     cutoff HITRAN (S_crit) 1e-29  nu_crit 2000
+     
 * Npoints: Number of grid points (usually an odd number) 
 
 `Npoints 100001` 
@@ -162,7 +171,7 @@ or
 
 
 
-* `HITRAN` is to use the HITRAN-format of the transition file or output.  Reading from hitran (.par) requires also the definition of the partition function `pf` and the isotopologue number `iso`. No .states is needed. To read from HITRAN use `HITRAN REAAD` 
+* `HITRAN` is to use the HITRAN-format of the transition file or output.  Reading from hitran (.par) requires also the definition of the partition function `pf` and the isotopologue number `iso`. No .states is needed. To read from HITRAN use `HITRAN READ` 
 
 `iso` is the isotopologue number of a HITRAN molecule, e.g. 261 for 12C2H2. 
 Example 
@@ -173,5 +182,23 @@ Example
     output C2H2_ab_g0.5
     Transitions  26_hit12.par
 
-  
+ HITRAN` can also form a section where there HITRAN-error codes are specified, e.g. 
+
+     
+     hitran
+      write
+      error-E  qn 4 ierr 4  vmax  10 ierr 3  vmax  20 ierr 2  vmax  30  ierr 1  vmax  40 ierr 0  vmax  100 
+      error-S  qn 4 ierr 5  vmax  10 ierr 4  vmax  20 ierr 3  vmax  100 
+      error-Air   ierr 4
+     end
+
+`error-E` and `error-S` are used to specify the ranges for the quantum numbers for different Energy and intensity error-codes, respectively.
+`qn` is the quantum number (the number of the QN-column after J) used for the error-specification. 
+`ierr` is followed by the error code, followed by 
+`vmax` (keyword) followed by the maximum value of qn this error code applies, which is followed by another error code. 
+`error-Air ierr` to give the error code for the HITRAN air-broadening (one constant value).  
+`error-self ierr` to give the error code for the HITRAN self-broadening (one constant value).
+`error-n ierr` to give the error code for the HITRAN n-broadening (one constant value).
+`error-delta ierr` to give the error code for the HITRAN line-shift (one constant value).
+
 
