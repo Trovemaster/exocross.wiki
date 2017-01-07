@@ -138,3 +138,15 @@ gives the maximal transition intensity per wavenumber interval, which is a cheap
     States       ScH.states
     Transitions  ScH.trans
 
+The intensity cut-off (stick) can be done using the HITRAN method: S = S0 nu/nu0 tanh(c2 nu /2/T) 
+for nu<=2000 cm-1 and 1e-29 cm/molecule above. 
+     
+    absorption
+    stick
+    cutoff HITRAN (S_crit) 1e-29  nu_crit 2000 
+    
+    output ScH_1500K_box_stick
+    States       ScH.states
+    Transitions  ScH.trans
+     
+
