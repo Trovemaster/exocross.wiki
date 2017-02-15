@@ -13,11 +13,20 @@
 
 `PF  1000.0`
 
-* Range:  Wavenumber range (cm-1) , from to:
+* Range:  Wavenumber (cm-1) or wavelength (um or micron) range, i.e. from nu1 to nu2:
 
-`Range 0.0 2000.000` 
+`Range 0.0 2000.000`
+
+Here is example for microns (wavelength), which however does nor work will all profiles: 
+     
+     Range 0.0 2000.000 um
+     
 
 > Aliases: Window, Frequencies, Wavenumbers, Range
+
+* um or micron: units of wavelength used in combination with Range
+
+* cm-1: units of wavenumber used in combination with Range, can be omitted as default. 
 
 * abundance: is the molecular abundance, which is the factor used in intensities or cross-sections. 
      
