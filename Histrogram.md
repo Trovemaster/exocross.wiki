@@ -62,3 +62,16 @@ For example:
       bin-J5_T3500_grid1_1e-4.xsec     5
     end
             
+A histogram can be produced using BIN as the "line-profile" type. This can be combined with the wavelength-range used instead of wavenumber-range (default) by providing `um` or `micron` as units in RANGE. `Bin' is used to bin all intensities into different wavenumber/wavelength grid points.  
+
+    Temperature  296.0
+    Range 1.0  1000.0  um 
+    
+    Npoints 10001
+    
+    absorption
+    bin
+    
+
+
+ 
