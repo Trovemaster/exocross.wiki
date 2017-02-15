@@ -115,6 +115,7 @@ give average intensity per the wavenumber or wavelength interval as defined by R
     Transitions  ScH.trans
     
 or 
+    
     (ScH bin spectrum)
     Temperature 1500.0
     Range 1.  100.0 um (or micron)
