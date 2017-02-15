@@ -2,9 +2,7 @@ The method is described in:
 C. Hill, S. N. Yurchenko, J. Tennyson, "Temperature-dependent molecular absorption cross sections for exoplanets and other atmospheres",  Icarus, 226, 1673-1677 (2013). 
 [link to article](http://www.sciencedirect.com/science/article/pii/S0019103512003041)
 
-* Gaussian profile 
-![Doppler](https://github.com/Trovemaster/exocross/blob/master/img/doppl.png)
-alpha is the half-width at half-maximum. 
+* Gaussian profile, HWHM is the half-width at half-maximum. 
 
 ### Example:
 
@@ -99,7 +97,7 @@ where b is the normalization factor.
     
 
 * bin 
-give average intensity per the wavenumber interval as defined by Range/(Npoints-1)
+give average intensity per the wavenumber or wavelength interval as defined by Range/(Npoints-1). The wavelength is invoked by adding um to the range values 
 
 ### Example:
 
@@ -116,6 +114,11 @@ give average intensity per the wavenumber interval as defined by Range/(Npoints-
     States       ScH.states
     Transitions  ScH.trans
     
+or 
+    (ScH bin spectrum)
+    Temperature 1500.0
+    Range 1.  100.0 um (or micron)
+
 
 * Box
 gives the maximal transition intensity per wavenumber interval, which is a cheaper alternative for the stick spectrum
