@@ -10,19 +10,19 @@
 > Aliases: Temp, Temperature
 
 * Temperature can be split into rotational temperature and vibrational temperature, which in input is given as 
+       
+      Temperature  (Rotational) 700 Vib (vibrational) 2000 (K) 
       
-     Temperature  (Rotational) 700 Vib (vibrational) 2000 (K) 
-     
 In this case it is also important to provide the addresses of the vibrational columns using the QN section. 
 
 * QN: The designation of the quantum numbers  (QN) to columns can be done using the QN section. In this section `vib` is used for the range of the vibrational QNs; `K` is for the column with the rotational "K"; `Sym` is for symmetry; `Nsym` is number of the symmetries; `Nmodes` stands for the number of vibrational modes. The column numbering starts after the J column (4th). The vibrational addressing is required for when vibrational temperature is used.
-     
-     QN
-       Vib 2 7 
-       Nmodes 9 
-       K  7
-     end
-     
+      
+      QN
+        Vib 2 7 
+        Nmodes 9 
+        K  7
+      end
+      
 
 * PF: input value of the partition function.
 
