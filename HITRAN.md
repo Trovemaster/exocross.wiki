@@ -1,6 +1,6 @@
 ExoCross can be used with the standard HITRAN line list by adding the `HITRAN`keyword anywhere in the input file (outside any sections). This will also require the partition function (`pf`) and isotopologue number (`iso`) defined. 
 
-Currently the HITRAN broadening parameters cannot be not used. The quantum numbers are also all ignored. The .states file is not required and ignored if given. The HITRAN total statistical weights are used directly.
+HITRAN broadening parameters will be used unless the species-section is given, which specifies the broadening.  The .states file is not required and ignored if given. The HITRAN total statistical weights are used directly.
 
 For example: 
 
@@ -22,7 +22,7 @@ For example:
     
     
 
-HITRAN keyword can also also used for writing in the HITRAN output. In this case the broadening parameters are expected to be specified for air and self as part of the SPECIES section, including delta. To invoke HITRAN output use WRITE next to the HITRAN keyword. The ID_ISO should be also specified using ISO keyword.
+HITRAN keyword can also also used for writing in the HITRAN output. In this case the broadening parameters are expected to be specified for air and self as part of the SPECIES section, including delta. To invoke HITRAN output use WRITE next to the HITRAN keyword, which starts a section, which should be ended either by END or an emty line. The ID_ISO should be also specified using ISO keyword.
 
 
     
@@ -34,6 +34,7 @@ HITRAN keyword can also also used for writing in the HITRAN output. In this case
     threshold -1e-25
     
     hitran write
+
     iso 28
     
     pressure  1.0
@@ -51,11 +52,10 @@ HITRAN keyword can also also used for writing in the HITRAN output. In this case
     Transitions  NO_128_N15.trans.head
     
     
-The following example allows one to specify the error codes (6 values) for the HITRAN format outputs. It is still a part of the HITRAN section, the six keywords (`error-E`, `error-S`, `error-Air`, `error-self`, `error-delta`) start lines with the corresponding specifications. The Energy and Intensity (S) lines are used to give the ranges of he quantum numbers for different error codes. The other four can hold only one error code.
+The following example allows one to specify the error codes (6 values) for the HITRAN format outputs. It is still a part of the HITRAN WRITE section, the six keywords (`error-E`, `error-S`, `error-Air`, `error-self`, `error-delta`) start lines with the corresponding specifications. The Energy and Intensity (S) lines are used to give the ranges of he quantum numbers for different error codes. The other four can hold only one error code.
 
      
-     hitran
-      write
+     hitran write
       error-E  qn 4 ierr 4  vmax  10 ierr 3  vmax  20 ierr 2  vmax  30  ierr 1  vmax  40 ierr 0  vmax  100 
       error-S  qn 4 ierr 5  vmax  10 ierr 4  vmax  20 ierr 3  vmax  100 
       error-Air   ierr 4
