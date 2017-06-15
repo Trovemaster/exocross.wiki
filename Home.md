@@ -1,3 +1,23 @@
-Welcome to the exocross wiki!
+# ExoCross documentations 
 
-[Manual](https://github.com/Trovemaster/exocross/wiki/Manual)
+[Introduction](https://github.com/Trovemaster/exocross/wiki/Introduction)
+
+[Applying-filters](https://github.com/Trovemaster/exocross/wiki/Applying-filters)
+
+[Computing-cross sections (Examples)](https://github.com/Trovemaster/exocross/wiki/Computing-cross-sections-(Examples))
+
+[Computing lifetimes](https://github.com/Trovemaster/exocross/wiki/Computing-lifetimes)
+
+[Cooling function](https://github.com/Trovemaster/exocross/wiki/Applying-filters)
+
+[Examples of batch jobs](https://github.com/Trovemaster/exocross/wiki/Examples-of-batch-jobs)
+
+[ExoCross keywords](https://github.com/Trovemaster/exocross/wiki/ExoCross-keywords)
+
+[Histrogram](https://github.com/Trovemaster/exocross/wiki/Histrogram)
+
+[HITRAN](https://github.com/Trovemaster/exocross/wiki/HITRAN)
+
+[Line profiles](https://github.com/Trovemaster/exocross/wiki/Line profiles)
+
+[Phoenix output format](https://github.com/Trovemaster/exocross/wiki/Phoenix-output-format)
