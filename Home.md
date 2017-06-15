@@ -18,6 +18,6 @@
 
 [HITRAN](https://github.com/Trovemaster/exocross/wiki/HITRAN)
 
-[Line profiles](https://github.com/Trovemaster/exocross/wiki/Line profiles)
+[Line profiles](https://github.com/Trovemaster/exocross/wiki/Line-profiles)
 
 [Phoenix output format](https://github.com/Trovemaster/exocross/wiki/Phoenix-output-format)
