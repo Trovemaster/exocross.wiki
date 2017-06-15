@@ -141,10 +141,11 @@ In combination with the keyword `histogram-J` the transition filename can be fol
 
 * `histogram-J` computing cross-sections using intensities saved on a grid with J-dependent histogram files. 
 
-* `NRAM`: number of transitions to put into RAM
+* `NRAM` or `Ncash`: number of transitions to put into RAM; Alias is `LINES-TO-CASH`
 
 * `Nprocs`: Number of OMP processes. Ideally should be the same as the number of omp-processors allocated, 
-            but would work with any number. 
+            but would work with any number. Aliases are `OMP_NUM_PROCS` and `OMP_PROCS`.
+
 * `mem`: maximal memory allocated for the job. It is used to estimate how many transitions can be put into RAM. Should be less than or equal too the memory of the system. 
 
 * `ioffset` is a in integer factor to compute the wavenumber offset in units of HWHM: 
