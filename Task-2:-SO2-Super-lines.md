@@ -9,23 +9,22 @@ See /scratch/dp114/dc-yurc1/exocross/SO2
 4. Create an input text file (e.g. `SO2_T_300K_step1_binning.inp`) as follows, e.g. using gedit or nano. This input file is to generate absorption intensities (cm/molecule) and `bin` then to the non-uniform grid of R=1,000,000 for T = 300 K. Each bin will then be used as super-lines at the next step. 
 The keywords are not sensitive to the case or exact positions. 
 
-     
-     mem 190.0 gb     (optional)
-     
-     NCache 1000000   (number of lines to cache, optional)
-     
-     
-     NPROCS 4         (number of cores used, optional)
+          
+     mem 190.0 gb
      
      Temperature  300
-     Range 1 1000.0 (cm-1)
-    
+     Range 1 1000.0
+     
      R 1000000
      
      absorption
      bin
      
-     output SO2_T_300_bin_R1M  (any name)
+     output SO2_T_300_bin_R1M
+     
+     NRAM 1000000
+     
+     NPROCS 4
      
      States "/scratch/dp114/shared/ExoMol/SO2/32S-16O2__ExoAmes.states"
      
