@@ -36,9 +36,9 @@
 This input file is to compute absorption CO cross sections for T = 2000 K on a grid of 0.1 cm-1 using the Doppler line profile. 
 
 5. Compute the Doppler by execute the command 
+
 `exocross.exe <CO_Doppler.inp >CO_Doppler.out `
       
-       exocross.exe <CO_Doppler.inp >CO_Doppler.out 
             
       
       
