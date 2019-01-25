@@ -21,3 +21,8 @@
 [Line profiles](https://github.com/Trovemaster/exocross/wiki/Line-profiles)
 
 [Phoenix output format](https://github.com/Trovemaster/exocross/wiki/Phoenix-output-format)
+
+
+[ExoCross Exercises](https://github.com/Trovemaster/exocross/wiki/Task-1:-CO-Doppler-cross-sections)
+[Task 1 ](https://github.com/Trovemaster/exocross/wiki/Task-1:-CO-Doppler-cross-sections)
+
