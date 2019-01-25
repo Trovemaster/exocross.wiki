@@ -37,6 +37,7 @@ The keywords are not sensitive to the case or exact positions.
      States "/scratch/dp114/shared/ExoMol/SO2/32S-16O2__ExoAmes.states"
      
      Transitions
+     
      "/scratch/dp114/shared/ExoMol/SO2/32S-16O2__ExoAmes__00000-00100.trans"
      "/scratch/dp114/shared/ExoMol/SO2/32S-16O2__ExoAmes__00100-00200.trans"
      "/scratch/dp114/shared/ExoMol/SO2/32S-16O2__ExoAmes__00200-00300.trans"
