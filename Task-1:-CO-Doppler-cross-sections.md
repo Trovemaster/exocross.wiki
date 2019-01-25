@@ -33,7 +33,8 @@ This input file is to compute absorption CO cross sections (cm2/molecue) for T =
 
 `exocross.exe <CO_Doppler.inp >CO_Doppler.out `
 
-This should produce a text file `CO_Doppler_2000K.xsec` with cross sections in the following two-column format 
+This should produce a text file `CO_Doppler_2000K.xsec` with cross sections in the following two-column format (wavenumber 
+ and cross sections)
        
        0.00000000E+000  2.94367130E-026
        2.00000000E+001  2.40232268E-024
