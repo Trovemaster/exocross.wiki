@@ -11,7 +11,7 @@
      
       bzip2 -d *.bz2
       
-4. Create an input text file (text in brackets is for comments and can be omitted) as follows
+4. Create an input text file  as follows, e.g. using gedit or nano (text in brackets is for comments and can be omitted):
 
      temperature 2000.0 (K)
      Range 0 20000 (cm-1)
