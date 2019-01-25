@@ -4,7 +4,7 @@
 
 ## [Task 1: CO Doppler cross sections](https://github.com/Trovemaster/exocross/wiki/Task-1:-CO-Doppler-cross-sections)
 
-
+## [Task 2: SO2 line list](https://github.com/Trovemaster/exocross/wiki/Task-2:-SO2-Super-lines)
 
 # ExoCross documentations 
 
