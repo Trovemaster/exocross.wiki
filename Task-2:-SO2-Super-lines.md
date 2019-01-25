@@ -11,7 +11,10 @@ The keywords are not sensitive to the case or exact positions.
 
      
      mem 190.0 gb     (optional)
+     
      NCache 1000000   (number of lines to cache, optional)
+     
+     
      NPROCS 4         (number of cores used, optional)
      
      Temperature  300
