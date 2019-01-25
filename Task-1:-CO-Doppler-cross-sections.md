@@ -26,6 +26,7 @@
      
      output CO_Doppler_2000K   (any name)
      
+(Not case sensitive)
 
 This input file is to compute absorption CO cross sections (cm2/molecue) for T = 2000 K on a grid of 0.1 cm-1 using the Doppler line profile. 
 
