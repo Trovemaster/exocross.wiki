@@ -38,10 +38,19 @@ This input file is to compute absorption CO cross sections for T = 2000 K on a g
 5. Compute the Doppler by execute the command 
 
 `exocross.exe <CO_Doppler.inp >CO_Doppler.out `
-      
-            
-      
-      
 
+This should produce a text file with cross sections in the following two-column format 
+       
+       0.00000000E+000  2.94367130E-026
+       2.00000000E+001  2.40232268E-024
+       4.00000000E+001  2.00324058E-023
+       6.00000000E+001  5.63337556E-023
+       8.00000000E+001  1.00047217E-022
+       1.00000000E+002  1.32660357E-022
+
+6.             
+      
+      
+This exercise can be checked in `/scratch/dp114/dc-yurc1/exocross/CO`. 
 
       
