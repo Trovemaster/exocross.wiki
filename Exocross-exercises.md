@@ -10,9 +10,4 @@
 
 > wget wget http://exomol.com/db/CO/12C-16O/Li2015/12C-16O__Li2015.states.bz
       
-      wget wget http://exomol.com/db/CO/12C-16O/Li2015/12C-16O__Li2015.states.bz
-      wget wget http://exomol.com/db/CO/12C-16O/Li2015/12C-16O__Li2015.states.bz
-      
-
-
 3. 
