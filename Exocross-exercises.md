@@ -8,6 +8,21 @@
 
 `wget wget http://exomol.com/db/CO/12C-16O/Li2015/12C-16O__Li2015.pf.bz` 
 
-> wget wget http://exomol.com/db/CO/12C-16O/Li2015/12C-16O__Li2015.states.bz
+3. Create an input text file (text in brackets is for comments and can be omitted) as follows 
+
+     temperature 2000.0 (K)
+     Range 0 20000 (cm-1)
+     
+     absorption
+     Doppler
+     mass 28 (16+12 in Dalton)
+     
+     States 12C-16O__Li2015.states
+     Transitions  12C-16O__Li2015.trans
+     
+     output CO_Doppler_2000K   (any name)
+     
+
+
+
       
-3. 
