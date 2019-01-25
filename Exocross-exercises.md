@@ -48,8 +48,11 @@ This should produce a text file with cross sections in the following two-column 
        8.00000000E+001  1.00047217E-022
        1.00000000E+002  1.32660357E-022
 
-6.             
-      
+6. It can be visualised, e.g., using xmgrace:            
+
+`xmgrace CO_Doppler_2000K.xsec`      
+
+See also the ExoMol cross-sections App [http://exomol.com/data/molecules/CO/12C-16O/xsec-Li2015/](http://exomol.com/data/molecules/CO/12C-16O/xsec-Li2015/) and the ExoMol Atlas [https://arxiv.org/pdf/1805.03711.pdf](https://arxiv.org/pdf/1805.03711.pdf)
       
 This exercise can be checked in `/scratch/dp114/dc-yurc1/exocross/CO`. 
 
