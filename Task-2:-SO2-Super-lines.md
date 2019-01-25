@@ -77,8 +77,6 @@ This calculation will produce a text file output SO2_T_300_bin_R1M.xsec with  in
 6. The next step is to prepare an input (e.g. `SO2_T_300K_step2.inp`) where the superlines `SO2_T_300_bin_R1M.xsec` are used to generate absorption cross sections on a regular wavenumber grid of 0.1 cm-1 using the Gaussian line profile with HWHM (lalf-width-at-half-maximum) of 0.5 cm-1. To this end `SO2_T_300_bin_R1M.xsec` is now used as a .trans file in combination with the the keyword `super-lines` as follows  
 
         
-        mem 190.0 gb
-        
         Temperature  300
         Range 1 1000.0
         
@@ -92,33 +90,15 @@ This calculation will produce a text file output SO2_T_300_bin_R1M.xsec with  in
         
         output SO2_T_300_gauss_0.5
         
-        NRAM 1000000
-        
-        NPROCS 4
-        
         States "/scratch/dp114/shared/ExoMol/SO2/32S-16O2__ExoAmes.states"
         Transitions SO2_T_300_bin_R1M.xsec
-        
 
-
-       
-       mem 190.0 gb 
-       Temperature  300
-Range 1 1000.0
-Npoints  10001
-super-lines  (<- this is the super-lines keyword!)
-absorption
-Gaussian
-hwhm 0.5
-output SO2_T_300_gauss_0.5
-NRAM 1000000
-NPROCS 4
-States "/scratch/dp114/shared/ExoMol/SO2/32S-16O2__ExoAmes.states"
-Transitions SO2_T_300_bin_R1M.xsec   (the file with binned super-lines from the previous step)
 
 6. This is a relatively simple calculation and hence can be run from the command line 
 
 `exocross.exe < SO2_T_300K_step2.inp > SO2_T_300K_step2.out`
+
+This run will produce a cross sections file `SO2_T_300_gauss_0.5.xsec`, which can be visualised with `xmgrace`. 
 
 See also the ExoMol cross-sections App [http://exomol.com/data/molecules/SO2/32S-16O2/xsec-ExoAmes/](http://exomol.com/data/molecules/SO2/32S-16O2/xsec-ExoAmes/) and the ExoMol Atlas [https://arxiv.org/pdf/1805.03711.pdf](https://arxiv.org/pdf/1805.03711.pdf)
       
