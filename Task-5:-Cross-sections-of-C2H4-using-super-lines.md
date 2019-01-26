@@ -13,6 +13,14 @@ and navigate there
 
 3. Create an ExoCross input file to generate absorption cross sections for C2H4 at T=500 K for 0-7000 cm-1 on a wavenumber grid of 0.1 cm- using the Gaussian line profile (HWHM=0.1 cm-1). Here is an example:
 
+        
+        Temperature  500 (K)
+        
+        Range 0 7000
+        Npoints 70001
+        
+
+
 
       
       Temperature  500 (K)
