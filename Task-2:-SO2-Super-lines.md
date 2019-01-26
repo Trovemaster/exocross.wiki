@@ -101,6 +101,29 @@ This calculation will produce a text file output SO2_T_300_bin_R1M.xsec with  in
 
 This run will produce a cross sections file `SO2_T_300_gauss_0.5.xsec`, which can be visualised with `xmgrace`. 
 
+
+
+7. A complete super-lines set for T=300 K (0-8000 cm-1) can be found in 
+
+        Temperature  300
+        Range 0 8000.0
+        Npoints  80001
+        
+        super-lines
+        
+        absorption
+        gaussian
+        hwhm 0.1
+        
+        output SO2_T_300_gauss_0.1
+        
+        States "/scratch/dp114/shared/ExoMol/SO2/32S-16O2__ExoAmes.states"
+        
+        Transitions "/scratch/dp114/shared/ExoMol/SO2/SO2_T_300_bin_R1M.xsec"
+        
+**Last task**: compute SO2 cross sections using super-lines for the range 0-8000 cm-1. 
+
+
 See also the ExoMol cross-sections App [http://exomol.com/data/molecules/SO2/32S-16O2/xsec-ExoAmes/](http://exomol.com/data/molecules/SO2/32S-16O2/xsec-ExoAmes/) and the ExoMol Atlas [https://arxiv.org/pdf/1805.03711.pdf](https://arxiv.org/pdf/1805.03711.pdf)
       
 This exercise can be found in `/scratch/dp114/dc-yurc1/exocross/SO2`. 
