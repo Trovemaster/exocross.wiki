@@ -19,26 +19,17 @@ and navigate there
         Range 0 7000
         Npoints 70001
         
-
-
-
-      
-      Temperature  500 (K)
-      
-
-
-
-
-      Range 0 7000
-      Npoints 70001
-      super-lines
-      absorption
-      gaussian
-      hwhm 0.1
-      output C2H4_Gaussian_SL_T1200K
-      States "/scratch/dp114/shared/ExoMol/C2H4/12C2-1H4__MaYTY.states"
-      Transitions "/scratch/dp114/shared/ExoMol/C2H4/12C2-1H4__MaYTY__0-7100__500K.super"
-      
+        super-lines
+        
+        absorption
+        gaussian
+        hwhm 0.1
+        
+        output C2H4_Gaussian_SL_T1200K
+        
+        States "/scratch/dp114/shared/ExoMol/C2H4/12C2-1H4__MaYTY.states"
+        Transitions "/scratch/dp114/shared/ExoMol/C2H4/12C2-1H4__MaYTY__0-7100__500K.super"
+        
 
 4. One could run this calculation directly from the command line:
 
