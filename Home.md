@@ -1,6 +1,6 @@
 # ExoCross Exercises
 
-## [Preparation ](https://github.com/Trovemaster/exocross/wiki/Configuration-of-DiRAC-machine) [DiRAC configuration](https://github.com/Trovemaster/exocross/wiki/Configuration-of-DiRAC-machine)
+## [DiRAC configuration](https://github.com/Trovemaster/exocross/wiki/Configuration-of-DiRAC-machine)
 
 ## [Task 1: CO Doppler cross sections](https://github.com/Trovemaster/exocross/wiki/Task-1:-CO-Doppler-cross-sections)
 
