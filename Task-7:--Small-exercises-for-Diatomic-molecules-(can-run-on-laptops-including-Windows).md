@@ -43,3 +43,5 @@ This will produce a new Stats file (.lifetime) with lifetimes written as the 5th
         States 23Na-1H__Rivlin.states
         Transitions 23Na-1H__Rivlin.trans
         
+6. An example of the cross sections of AlO can be found in `/scratch/dp114/dc-yurc1/exocross/AlO`.
+
