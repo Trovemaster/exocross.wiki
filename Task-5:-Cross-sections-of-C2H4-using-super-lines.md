@@ -43,29 +43,27 @@ The job will take less than 10 min.
 
 5. Now we generate the same cross-sections using the line list directly (i.e. from a .trans file) for a smaller region 3000-3100 cm-1. This calculation will take longer, therefore it will be submitted to the high memory (1.4 Tb). In the following example we also specify the number of cores and the number of lines to cache, necessary to use the parallelisaion and vectorisation of ExoCross more efficiently.
 
-     
-     mem 190.0 gb
-     Ncache 100000000
-     NPROCS 36
-     
-     Temperature  500 (K)
-     
-     Range 0 7000
-     Npoints 70001
-     
-     pffile "/scratch/dp114/shared/ExoMol/C2H4/12C2-1H4__MaYTY.pf"
-     
-     absorption
-     gaussian
-     hwhm 0.1
-     
-     output C2H4_Gaussian_T1200K
-     
-     States "/scratch/dp114/shared/ExoMol/C2H4/12C2-1H4__MaYTY.states"
-     
-     Transitions
-     "/scratch/dp114/shared/ExoMol/C2H4/12C2-1H4__MaYTY__03000-03100.trans"
-     end
+        
+        mem 140.0 gb
+        Ncache 1000000000
+        NPROCS 36
+        
+        Temperature  500 (K)
+        
+        Range 0 7000
+        Npoints 70001
+        
+        pffile "/scratch/dp114/shared/ExoMol/C2H4/12C2-1H4__MaYTY.pf"
+        
+        absorption
+        gaussian
+        hwhm 0.1
+        
+        output C2H4_Gaussian_T1200K
+        States "/scratch/dp114/shared/ExoMol/C2H4/12C2-1H4__MaYTY.states"
+        Transitions "/scratch/dp114/shared/ExoMol/C2H4/12C2-1H4__MaYTY__03000-03100.trans"
+        
+
      .
 6. Submit this exocross calculation as "a job" to he high memory machine for 36 cores via the command 
 
