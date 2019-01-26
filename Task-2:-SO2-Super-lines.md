@@ -61,7 +61,7 @@ It can be cancelled with
 
 `canceljob <jobid>`
 
-This calculation will produce a text file output SO2_T_300_bin_R1M.xsec with  in the following two-column format, which will be used as a set of **super-lines** with the positions (cm-1) defined in the first column and the combined absorption coefficient from the second column (cm/molecule)
+This calculation will produce a text file SO2_T_300_bin_R1M.xsec with the following two-column format, which will be used as a set of **super-lines** with the positions (cm-1) defined in the first column and the combined absorption coefficient from the second column (cm/molecule)
        
         position        combined intensity 
         .....
