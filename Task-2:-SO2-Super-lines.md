@@ -1,8 +1,12 @@
 See /scratch/dp114/dc-yurc1/exocross/SO2
 
-1. In /scratch/dp114/<use-name> create a directory SO2 and navigate there 
+1. In /scratch/dp114/<user-name> create a directory SO2 and navigate there 
+
+`cd /scratch/dp114/<user-name>`
+
+`mkdir SO2`
      
-`cd /scratch/dp114/<use-name>/SO2`
+`cd SO2`
 
 2. The SO2 line list can be found at [http://exomol.com/data/molecules/SO2/32S-16O2/ExoAmes/](http://exomol.com/data/molecules/SO2/32S-16O2/ExoAmes/). It can be partially also accessed locally at /scratch/dp114/shared/ExoMol/SO2. 
 
