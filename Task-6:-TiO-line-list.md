@@ -10,6 +10,9 @@ The line list can be accessed at `/scratch/dp114/shared/ExoMol/TiO`.
      Temperature  2000 (K)
      Range 8000 20000  (cm-1)
      
+
+
+     
      Npoints 1200001
      
      absorption
