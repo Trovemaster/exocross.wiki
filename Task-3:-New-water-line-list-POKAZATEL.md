@@ -144,6 +144,38 @@ will produce a .par file (1H2-16O__POKAZATEL_4200) in the HITRAN format:
         11 4200.513452 0.635E-39 0.177E+01.02400.240 9532.51320.380.000000  1  1  1 B2  1  1  0 B1                    18 8 1   17 6 1 250000 0 0 0 0 0 0   111.0  105.0
         
 
+
+9. A larger set of pre-computed absorption super-lines for H2O (POKAZATEL) on a grid of temperatures can be found in /scratch/dp114/shared/ExoMol/H2O/ locally as well as at http://exomol.com/data/molecules/H2O/1H2-16O/POKAZATEL/
+Below is an example of using this set for generating absorption cross-sections of water for T=1200 K and P=1 atm on the wavenumber grid of 0-41000 cm-1 with the resolution of 1 cm-1 using the Voigt lin profile. 
+
+        
+        Temperature  1200
+        pressure  1.0 (atm)
+        
+        Range 0 41000
+        Npoints 41001
+        
+        super-lines
+        
+        absorption
+        Voigt
+        
+        species
+             H2 file 1H2-16O__H2.broad  ratio 0.85
+             he file 1H2-16O__He.broad  ratio 0.15
+        end
+        
+        output H2O_Voigt_SL_T1200K
+
+        Ncache 100000000
+        NPROCS 18
+        
+        States "/scratch/dp114/shared/ExoMol/H2O/1H2-16O__POKAZATEL.states"
+        Transitions
+          "/scratch/dp114/shared/ExoMol/H2O/1H2-16O__POKAZATEL__0-41200__1200K.super"
+        end
+        
+
       
 This exercise can be found in `/scratch/dp114/dc-yurc1/exocross/H2O`. 
 
