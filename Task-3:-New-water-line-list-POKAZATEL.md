@@ -175,7 +175,7 @@ Below is an example of using this set for generating absorption cross-sections o
           "/scratch/dp114/shared/ExoMol/H2O/1H2-16O__POKAZATEL__0-41200__1200K.super"
         end
         
-
+10. Plot the cross sections (`H2O_Voigt_SL_T1200K`) using, e.g., xmgrace, which can be compareed to the cross sections of water generated using the exomol cross-sections app at http://exomol.com/data/molecules/H2O/1H2-16O/xsec-POKAZATEL/
       
 This exercise can be found in `/scratch/dp114/dc-yurc1/exocross/H2O`. 
 
