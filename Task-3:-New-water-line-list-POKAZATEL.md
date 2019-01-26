@@ -73,7 +73,9 @@ This calculation will produce a text output H2O_4200_1000_Voigt.xsec the followi
        
 6. Now increase the resolution to 0.01 cm-1 by changing the Npoints value to 10001 and rerun the calculation (don't forget to change the name of the `output` file to something different). This calculation will take more than 3 min. 
 
-7. To convert the exomol line list into the HITRAN format, use the following template (1H2-16O__POKAZATEL_HITRAN_4200.inp):
+7. **Super lines**.  POKAZATEL super-lines for H2O can be found in `/scratch/dp114/shared/ExoMol/H2O` for a set of temperatures and resolution of 1,000,000. Using this set, compute absorption cross sections of water for T = 1000 K, P=2 atm for the spectroscopic range 0-30000 cm-1 and the resolution of 0.1 cm-1 and the Voigt profile assuming the H2/He as broadeners (85%/15%). 
+
+8. To convert the exomol line list into the HITRAN format, use the following template (1H2-16O__POKAZATEL_HITRAN_4200.inp):
 
         
         Temperature  296
