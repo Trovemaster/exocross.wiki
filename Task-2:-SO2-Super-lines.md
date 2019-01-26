@@ -49,7 +49,7 @@ or `submitted` to the DiRAC scheduler to be run on a high memory (1.4 Tb) machin
 `start_xcross.sh SO2_T_300K_step1_binning.inp 4`
 
 The submission scripts can be found in /scratch/dp114/shared/bin
-The job status can be checked using\
+The job status can be checked using
 
 `qstat -u <user-name>`
 
