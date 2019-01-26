@@ -10,7 +10,7 @@
 
 ## [Task 4: ExoCross with HITRAN](https://github.com/Trovemaster/exocross/wiki/Task-4:-ExoCross-with-HITRAN)
 
-## [Task 5: C2H4 cross sections from super lines](https://github.com/Trovemaster/exocross/wiki/Cross-sections-of-C2H4-using-super-lines)
+## [Task 5: C2H4 cross sections from super lines](https://github.com/Trovemaster/exocross/wiki/Task-5:-Cross-sections-of-C2H4-using-super-lines)
 
 ## [Useful Linux commands](https://github.com/Trovemaster/exocross/wiki/Useful-Linux-commands)
 
