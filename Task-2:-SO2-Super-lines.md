@@ -4,7 +4,7 @@ See /scratch/dp114/dc-yurc1/exocross/SO2
      
 `cd /scratch/dp114/<use-name>/SO2`
 
-2. The SO2 line list can be found at [http://exomol.com/data/molecules/SO2/32S-16O2/ExoAmes/](http://exomol.com/data/molecules/SO2/32S-16O2/ExoAmes/). It can be parasitically also accessed locally at /scratch/dp114/shared/ExoMol/SO2. 
+2. The SO2 line list can be found at [http://exomol.com/data/molecules/SO2/32S-16O2/ExoAmes/](http://exomol.com/data/molecules/SO2/32S-16O2/ExoAmes/). It can be partially also accessed locally at /scratch/dp114/shared/ExoMol/SO2. 
 
 4. Create an input text file (e.g. `SO2_T_300K_step1_binning.inp`) as follows, e.g. using gedit or nano. This input file is to generate absorption intensities (cm/molecule) and `bin` then to the non-uniform grid of R=1,000,000 for T = 300 K. Each bin will then be used as super-lines at the next step. The keywords are not sensitive to the case or exact positions. 
 
