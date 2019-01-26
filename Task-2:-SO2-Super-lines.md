@@ -38,7 +38,7 @@ See /scratch/dp114/dc-yurc1/exocross/SO2
         "/scratch/dp114/shared/ExoMol/SO2/32S-16O2__ExoAmes__00900-01000.trans"
         end
         
-
+Note that the partition function will be computed using the energies from the.states file. 
 
 5. The exocross can be either run from the command line (slow)
 
