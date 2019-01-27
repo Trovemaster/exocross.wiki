@@ -12,8 +12,6 @@
 
 ## [Task 5: C2H4 cross sections from super lines](https://github.com/Trovemaster/exocross/wiki/Task-5:-Cross-sections-of-C2H4-using-super-lines)
 
-## [Useful Linux commands](https://github.com/Trovemaster/exocross/wiki/Useful-Linux-commands)
-
 ## [ Task 6: TiO line list](https://github.com/Trovemaster/exocross/wiki/Task-6:-TiO-line-list)
 
 ## [Task 7: Small exercises for Diatomic molecules (can run on laptops including Windows)](https://github.com/Trovemaster/exocross/wiki/Task-7:--Small-exercises-for-Diatomic-molecules-(can-run-on-laptops-including-Windows))
