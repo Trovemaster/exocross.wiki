@@ -6,7 +6,7 @@
 
 ## [Task 2: SO2 super-lines](https://github.com/Trovemaster/exocross/wiki/Task-2:-SO2-Super-lines)
 
-## [ask 3: New water line list POKAZATEL and super lines](https://github.com/Trovemaster/exocross/wiki/Task-3:-New-water-line-list-POKAZATEL-and-super-lines)
+## [Task 3: New water line list POKAZATEL and super lines](https://github.com/Trovemaster/exocross/wiki/Task-3:-New-water-line-list-POKAZATEL-and-super-lines)
 
 ## [Task 4: ExoCross with HITRAN](https://github.com/Trovemaster/exocross/wiki/Task-4:-ExoCross-with-HITRAN)
 
