@@ -14,6 +14,9 @@
 
 ## [Useful Linux commands](https://github.com/Trovemaster/exocross/wiki/Useful-Linux-commands)
 
+## [Task 7: Small exercises for Diatomic molecules (can run on laptops including Windows)](https://github.com/Trovemaster/exocross/wiki/Task-7:--Small-exercises-for-Diatomic-molecules-(can-run-on-laptops-including-Windows))
+
+
 
 # ExoCross documentations 
 
