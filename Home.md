@@ -14,7 +14,11 @@
 
 ## [Useful Linux commands](https://github.com/Trovemaster/exocross/wiki/Useful-Linux-commands)
 
+## [ Task 6: TiO line list](https://github.com/Trovemaster/exocross/wiki/Task-6:-TiO-line-list)
+
 ## [Task 7: Small exercises for Diatomic molecules (can run on laptops including Windows)](https://github.com/Trovemaster/exocross/wiki/Task-7:--Small-exercises-for-Diatomic-molecules-(can-run-on-laptops-including-Windows))
+
+## [Useful Linux commands](https://github.com/Trovemaster/exocross/wiki/Useful-Linux-commands)
 
 
 
