@@ -161,8 +161,8 @@ Below is an example of using this set for generating absorption cross-sections o
         Voigt
         
         species
-             H2 file 1H2-16O__H2.broad  ratio 0.85
-             he file 1H2-16O__He.broad  ratio 0.15
+             H2 gamma 0.065 n 0.5  t0 296.0   ratio 0.85
+             he gamma 0.03  n 0.3  t0 296.0   ratio 0.15
         end
         
         output H2O_Voigt_SL_T1200K
