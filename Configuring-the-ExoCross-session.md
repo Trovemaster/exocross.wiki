@@ -11,6 +11,11 @@
 3. Add to your .bashrc (in /home/<user-name>) or execute
      
      export PATH=${PATH}:/scratch/dp114/shared/bin/
+
+
+The ExoCross examples can be obtained from github here 
+git clone https://github.com/Trovemaster/ExoCross-examples
+
 ## Windows 
 - On Windows, download the Exocross executable  [xcross_dos.exe](https://github.com/Trovemaster/exocross/raw/master/exe/xcross_dos.exe) and the batch file 
  [exocross.bat](https://github.com/Trovemaster/exocross/raw/master/exe/run_exocross.bat) 
