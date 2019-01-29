@@ -46,7 +46,11 @@ This should produce a text file `CO_Doppler_2000K.xsec` with cross sections in t
 
 6. It can be visualised, e.g., using xmgrace:            
 
-`xmgrace CO_Doppler_2000K.xsec`      
+`xmgrace CO_Doppler_2000K.xsec`     
+
+or `gnuplot`:  
+
+`gnuplot -persist  -e "plot 'CO_Doppler_2000K.xsec'  using 1:2 notitle w l"`
 
 See also the ExoMol cross-sections App [http://exomol.com/data/molecules/CO/12C-16O/xsec-Li2015/](http://exomol.com/data/molecules/CO/12C-16O/xsec-Li2015/) and the ExoMol Atlas [https://arxiv.org/pdf/1805.03711.pdf](https://arxiv.org/pdf/1805.03711.pdf)
       
