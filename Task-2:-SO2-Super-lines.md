@@ -103,8 +103,9 @@ This calculation will produce a text file SO2_T_300_bin_R1M.xsec with the follow
 
 `exocross.exe < SO2_T_300K_step2.inp > SO2_T_300K_step2.out`
 
-This run will produce a cross sections file `SO2_T_300_gauss_0.5.xsec`, which can be visualised with `xmgrace`. 
+This run will produce a cross sections file `SO2_T_300_gauss_0.5.xsec`, which can be visualised with `xmgrace` or gnuplot 
 
+`gnuplot -persist  -e "plot 'SO2_T_300_gauss_0.5.xsec'  using 1:2 notitle w l"`
 
 
 7. A complete super-lines set for T=300 K (0-8000 cm-1) can be found in 
