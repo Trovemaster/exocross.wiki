@@ -12,6 +12,10 @@
      
      export PATH=${PATH}:/scratch/dp114/shared/bin/
 
+4. If you plan to use xmgrace 
+
+`module load xmgrace/5.1.25`
+
 
 The ExoCross examples can be obtained from github here 
 git clone https://github.com/Trovemaster/ExoCross-examples
