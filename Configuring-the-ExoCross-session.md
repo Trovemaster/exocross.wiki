@@ -13,7 +13,7 @@
      export PATH=${PATH}:/scratch/dp114/shared/bin/
 ## Windows 
 - On Windows, download the Exocross executable  [xcross_dos.exe](https://github.com/Trovemaster/exocross/raw/master/exe/xcross_dos.exe) and the batch file 
- [exocross.bat](https://github.com/Trovemaster/exocross/raw/master/exe/exocross.bat) 
+ [exocross.bat](https://github.com/Trovemaster/exocross/raw/master/exe/run_exocross.bat) 
 run from the github repository at https://github.com/Trovemaster/exocross and place into a folder you will use for this tutorial. 
 
 ## Linux
