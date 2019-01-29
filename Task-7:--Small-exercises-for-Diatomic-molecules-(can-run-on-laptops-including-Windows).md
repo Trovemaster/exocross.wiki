@@ -45,3 +45,5 @@ This will produce a new Stats file (.lifetime) with lifetimes written as the 5th
         
 6. An example of the cross sections of AlO can be found in `/scratch/dp114/dc-yurc1/exocross/AlO`.
 
+7. More diatomics can be found in `/scratch//dp114/shared/ExoMol`
+
