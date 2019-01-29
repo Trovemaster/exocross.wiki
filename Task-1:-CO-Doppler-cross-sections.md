@@ -54,6 +54,10 @@ or `gnuplot`:
 
 `gnuplot -persist  -e "plot 'CO_Doppler_2000K.xsec'  using 1:2 notitle w l"`
 
+xmgrace needs to be activated via 
+
+`module load xmgrace/5.1.25`
+
 See also the ExoMol cross-sections App [http://exomol.com/data/molecules/CO/12C-16O/xsec-Li2015/](http://exomol.com/data/molecules/CO/12C-16O/xsec-Li2015/) and the ExoMol Atlas [https://arxiv.org/pdf/1805.03711.pdf](https://arxiv.org/pdf/1805.03711.pdf)
       
 This exercise can be checked in `/scratch/dp114/dc-yurc1/exocross/CO`. 
