@@ -1,6 +1,6 @@
 # ExoCross Exercises
 
-## [Configuring a DiRAC session](https://github.com/Trovemaster/exocross/wiki/Configuring-a-DiRAC-session)
+## [Configuring the ExoCross session](https://github.com/Trovemaster/exocross/wiki/Configuring-the-ExoCross-session)
 
 ## [Task 1: CO Doppler cross sections](https://github.com/Trovemaster/exocross/wiki/Task-1:-CO-Doppler-cross-sections)
 
