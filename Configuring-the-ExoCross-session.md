@@ -12,13 +12,15 @@
      
      export PATH=${PATH}:/scratch/dp114/shared/bin/
 ## Windows 
-- On Windows, download the Exocross executable  [xcross_dos.exe](https://github.com/Trovemaster/exocross/blob/master/exe/xcross_dos.exe) and the batch file run_exocross.bat from the github repository at https://github.com/Trovemaster/exocross and place into a folder you will use for this tutorial. 
+- On Windows, download the Exocross executable  [xcross_dos.exe](https://github.com/Trovemaster/exocross/raw/master/exe/xcross_dos.exe) and the batch file 
+ [exocross.bat](https://github.com/Trovemaster/exocross/raw/master/exe/exocross.bat) 
+run from the github repository at https://github.com/Trovemaster/exocross and place into a folder you will use for this tutorial. 
 
 ## Linux
 
-- Download [exocross.exe](https://github.com/Trovemaster/exocross/blob/master/exe/exocross.exe) if the former does not work) into a working folder (please also try [xcross_linux.v2.x](https://github.com/Trovemaster/exocross/blob/master/exe/xcross_linux.v2.x). 
+- Download [exocross.exe](https://github.com/Trovemaster/exocross/raw/master/exe/exocross.exe) if the former does not work) into a working folder (please also try [xcross_linux.v2.x](https://github.com/Trovemaster/exocross/raw/master/exe/xcross_linux.v2.x). 
 
 ## On Mac 
 
-- Download [exocross_mac.exe](https://github.com/Trovemaster/exocross/blob/master/exe/exocross_mac.exe) into a working folder.
+- Download [exocross_mac.exe](https://github.com/Trovemaster/exocross/raw/master/exe/exocross_mac.exe) into a working folder.
  
