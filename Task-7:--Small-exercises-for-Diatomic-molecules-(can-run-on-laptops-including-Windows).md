@@ -43,7 +43,5 @@ This will produce a new Stats file (.lifetime) with lifetimes written as the 5th
         States 23Na-1H__Rivlin.states
         Transitions 23Na-1H__Rivlin.trans
         
-6. An example of the cross sections of AlO can be found in `/scratch/dp114/dc-yurc1/exocross/AlO`.
-
-7. More diatomics can be found in `/scratch//dp114/shared/ExoMol`
+6. An example of the cross sections of AlO can be found in `/scratch/dp114/dc-yurc1/exocross/AlO`. Use this example to produce cross sections for FeH and BeH see  `/scratch//dp114/shared/ExoMol`, or any other diatomic from http://exomol.com/data/molecules/.
 
