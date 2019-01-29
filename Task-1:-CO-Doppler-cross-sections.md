@@ -12,19 +12,21 @@
       bzip2 -d *.bz2
       
 4. Create an input text file  as follows, e.g. using gedit or nano (text in brackets is for comments and can be omitted):
-
-     temperature 2000.0 (K)
-     Range 0 20000 (cm-1)
-     Npoints 200001  (0.1 step)
      
-     absorption
-     Doppler
-     mass 28 (16+12 in Dalton)
+ 
+      temperature 2000.0 (K)
+      Range 0 20000 (cm-1)
+      Npoints 200001  (0.1 step)
+      
+      absorption
+      Doppler
+      mass 28 (16+12 in Dalton)
      
      States 12C-16O__Li2015.states
      Transitions  12C-16O__Li2015.trans
      
      output CO_Doppler_2000K   (any name)
+     
      
 (Not case sensitive)
 
